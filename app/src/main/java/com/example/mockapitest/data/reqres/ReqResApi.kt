@@ -12,7 +12,7 @@ import io.ktor.client.statement.HttpResponse
 import io.ktor.http.ContentType
 import io.ktor.http.contentType
 import io.ktor.http.isSuccess
-
+//Проект
 class ReqResApi(private val client: HttpClient) {
     private val base = "https://reqres.in"
 

@@ -1,7 +1,7 @@
 package com.example.mockapitest.data.reqres
 
 import kotlinx.serialization.Serializable
-
+//Проект
 @Serializable data class CreateUserReq(val name: String, val job: String)
 @Serializable data class CreateUserRes(val id: String, val name: String, val job: String, val createdAt: String)
 
