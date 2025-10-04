@@ -22,6 +22,8 @@ import kotlinx.serialization.json.Json
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.fail
 
+//Проект
+
 @Epic("ReqRes API Mock")
 @Feature("Negative cases")
 class ReqResApiMockNegativeTest {

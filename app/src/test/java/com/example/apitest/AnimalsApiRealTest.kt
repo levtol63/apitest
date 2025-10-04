@@ -22,6 +22,7 @@ import kotlinx.serialization.json.Json
 import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Test
 import java.util.UUID
+//Проект
 
 @Epic("Animals API (public-apis)")
 @Feature("Real HTTP (no mocks)")

@@ -1,0 +1,2 @@
+status  = success
+message = https://images.dog.ceo/breeds/terrier-norwich/n02094258_3197.jpg
